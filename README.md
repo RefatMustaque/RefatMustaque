@@ -1,13 +1,13 @@
 # Refat Bin Mustaque
 
-Software Engineer with 7.5+ years of experience building enterprise and SaaS platforms across the UK and Bangladesh.
+Software Engineer with 8+ years of experience building enterprise and SaaS platforms across the UK and Bangladesh.
 I currently lead development on the frankk. Direct Mail platform at BakerGoodChild, focused on scalable campaign automation, analytics, and reliable delivery pipelines.
 
 I specialize in designing secure backend systems, production APIs, and maintainable architecture that supports long-term product growth.
 
 ## Snapshot
 
-- 7.5+ years in software engineering across fintech, pharma, logistics, SaaS, and public sector systems
+- 8+ years in software engineering across fintech, pharma, logistics, SaaS, and public sector systems
 - Leading engineering work for a direct mail platform used by 800+ users
 - Strong focus on ASP.NET Core, distributed systems, and pragmatic architecture
 - Comfortable owning systems end to end: planning, delivery, optimization, and production support

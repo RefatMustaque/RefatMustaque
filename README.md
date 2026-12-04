@@ -29,6 +29,11 @@ I specialize in designing secure backend systems, production APIs, and maintaina
 - [GitHub Scrapper](https://githubscrapper.refatmustaque.com)
   Utility to export GitHub repositories as text or interactive HTML.
 
+## Writing
+
+- [Payment Gateway Callbacks Not Working on Localhost? Fix It with Dev Tunnel](https://notes.refatmustaque.com/payment/cardstream/tools/2026/03/31/payment-gateway-callbacks-not-working-on-localhost-fix-it-with-dev-tunnel.html)
+  How I tested Cardstream payment callbacks locally with Dev Tunnels.
+
 ## Tech Stack
 
 - Languages: C#, JavaScript, TypeScript, PHP

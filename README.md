@@ -34,6 +34,12 @@ I specialize in designing secure backend systems, production APIs, and maintaina
 - [Payment Gateway Callbacks Not Working on Localhost? Fix It with Dev Tunnel](https://notes.refatmustaque.com/payment/cardstream/tools/2026/03/31/payment-gateway-callbacks-not-working-on-localhost-fix-it-with-dev-tunnel.html)
   How I tested Cardstream payment callbacks locally with Dev Tunnels.
 
+- [Cardstream Payment Gateway Signature Verification in C#](https://notes.refatmustaque.com/payment/security/cardstream/2026/03/25/cardstream-signature-verification.html)
+  How to verify Cardstream payment signatures in C#.
+
+- [A Simple GitHub Action to Deploy .NET App to Linux](https://notes.refatmustaque.com/2026/03/10/github-action-smart-deploy-without-headache.html)
+  Deploying a .NET app to a Linux server with GitHub Actions.
+
 ## Tech Stack
 
 - Languages: C#, JavaScript, TypeScript, PHP
